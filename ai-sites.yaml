@@ -28,3 +28,16 @@ payload:
   - DOMAIN-SUFFIX,notebook.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
+
+  # Antigravity（反重力）
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity-pa.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+  - DOMAIN-SUFFIX,aicode.googleapis.com
+  - DOMAIN-SUFFIX,businessaicode.googleapis.com
+  - DOMAIN,cloudaicompanion.googleapis.com
