@@ -52,4 +52,10 @@ payload:
   - DOMAIN-SUFFIX,businessaicode.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
   - DOMAIN-SUFFIX,turns.goog
+  - DOMAIN,stun.l.google.com
+  - DOMAIN,stun1.l.google.com
+  - DOMAIN,stun2.l.google.com
+  - DOMAIN,stun3.l.google.com
+  - DOMAIN,stun4.l.google.com
   - AND,((IP-CIDR,74.125.0.0/16,no-resolve),(DST-PORT,3478))
+  - AND,((IP-CIDR,74.125.0.0/16,no-resolve),(DST-PORT,19302))
