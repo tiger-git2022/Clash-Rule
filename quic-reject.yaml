@@ -1,3 +1,2 @@
-payload:
-  # 拦截 QUIC (UDP 443)，让浏览器自动回退 TCP (HTTP/2)，避免 TUN 模式下 QUIC 泄漏或被限速卡死
-  - AND,((NETWORK,UDP),(DST-PORT,443))
+# 已停用全局 QUIC (UDP 443) 拦截（避免误杀 WebRTC/TURNS 等实时连接）；保留空文件以防旧订阅刷新报 404
+payload: []
